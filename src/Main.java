@@ -1,3 +1,4 @@
+import java.util.Random;
 import java.util.Scanner;
 
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
@@ -30,6 +31,7 @@ public class Main {
         int number2= s.nextInt();
         System.out.println("Please input number 3 ");
         int number3= s.nextInt();
+        s.nextLine();
 
         if(number1>number2 && number1>number3){
             System.out.println("The greatest number is " +number1);
@@ -41,36 +43,16 @@ public class Main {
         /*3.Write a Java program that generates an integer between 1 and 7
 and displays the name of the weekday.*/
 
-        System.out.println("choose a number between 1-7 ");
-        int choice= s.nextInt();
+        Random r = new Random();
+        int random = r.nextInt(7)+1;
 
-        switch (choice){
-            case 1:
-                System.out.println("sunday");
-                break;
-            case 2:
-                System.out.println("Monday");
-                break;
-            case 3:
-                System.out.println("Tuesday");
-                break;
-            case 4 :
-                System.out.println("wednesday");
-                break;
-            case 5:
-                System.out.println("Thursday");
-                break;
-            case 6:
-                System.out.println("Friday");
-                break;
-            case 7:
-                System.out.println("Saturday");
-                break;
-
-            default:
-                System.out.println("please choose a number between 1-7");
-                break;
-        }
+        if(random==1) System.out.println("sunday");
+        else if(random==2) System.out.println("Monday");
+        else if(random==3) System.out.println("Tuesday");
+        else if(random==4) System.out.println("wednesday");
+        else if(random==5) System.out.println("Thursday");
+        else if (random==6) System.out.println("Friday");
+        else System.out.println("Saturday");
 
 
         /*4. Write a program that takes a numeric score as input and prints
@@ -110,7 +92,7 @@ categorizes them into one of three age categories: "Child,"
             System.out.println("you are a teenager");
 
         } else if (age>=20) {
-            System.out.println("you ar an adult");
+            System.out.println("you are an adult");
 
         }
     }
